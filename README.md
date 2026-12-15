@@ -158,10 +158,14 @@ ORDER BY total_customers DESC;
 Both views can be connected directly to Power BI or Excel.
 
 ## Key Insights
-- <insight 1, e.g. sales trend across years>
-- <insight 2, e.g. category contributing the most to total sales>
-- <insight 3, e.g. number of VIP vs Regular vs New customers>
 
+### 1. Category Contribution
+![Category share](docs/category_share.png)
+> 🥇 <Bikes contribute 96.46% of total sales>
+
+### 2. Customer Segments
+![Customer segments](docs/customer_segments.png)
+> 👥 <one line, e.g. X VIP, Y Regular, Z New customers>
 ## How to Run
 1. Clone the repo
 2. Update the CSV paths in `scripts/00_init_database.sql` and run it
