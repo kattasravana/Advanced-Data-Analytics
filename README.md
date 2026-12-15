@@ -161,11 +161,11 @@ Both views can be connected directly to Power BI or Excel.
 
 ### 1. Category Contribution
 ![Category share](docs/category_share.png)
-> 🥇 <Bikes contribute 96.46% of total sales>
+> 🥇 Bikes contribute 96.46% of total sales
 
 ### 2. Customer Segments
 ![Customer segments](docs/customer_segments.png)
-> 👥 <one line, e.g. X VIP, Y Regular, Z New customers>
+> 👥 X VIP, Y Regular, Z New customers
 ## How to Run
 1. Clone the repo
 2. Update the CSV paths in `scripts/00_init_database.sql` and run it
