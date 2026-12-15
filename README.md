@@ -165,7 +165,7 @@ Both views can be connected directly to Power BI or Excel.
 
 ### 2. Customer Segments
 ![Customer segments](docs/customer_segments.png)
-> 👥 X VIP, Y Regular, Z New customers
+> 👥  1655 VIP, 2198 Regular, 14631 New customers
 ## How to Run
 1. Clone the repo
 2. Update the CSV paths in `scripts/00_init_database.sql` and run it
